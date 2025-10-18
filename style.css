@@ -1,0 +1,537 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+img {
+  vertical-align: middle;
+}
+ul,
+ol,
+li {
+  list-style: none;
+}
+a,
+span {
+  display: inline-block;
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+a,
+p,
+ul,
+li,
+div,
+section,
+nav {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1170px;
+  margin: auto;
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/*=========== Navbar Style =========== */
+nav {
+  width: 100%;
+  height: 105px;
+  background-color: #fff;
+}
+
+.nav_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: inherit;
+}
+
+.brand_logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.brand_logo h2 {
+  font-size: 28px;
+
+  font-weight: 700;
+  color: #181818;
+  text-transform: capitalize;
+}
+
+.navItem {
+  display: flex;
+  column-gap: 50px;
+}
+
+.navItem_li_a {
+  text-transform: capitalize;
+  color: #181818;
+  font-size: 18px;
+  font-weight: 500;
+  transition: all linear 0.2s;
+}
+
+.navItem_li_a:hover {
+  color: #5956e8;
+}
+
+.btn {
+  padding: 13px 24px;
+  background-color: #5956e8;
+  color: #fff;
+  font-size: 18px;
+
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  text-transform: capitalize;
+}
+
+/*=========== Navbar Style =========== */
+
+/*=========== Banner Style =========== */
+
+#bannerPart {
+  height: 86vh;
+  background-color: #5956e8;
+}
+
+.bannerWrapper {
+  display: flex;
+  height: inherit;
+}
+
+.bannerLeft {
+  width: 500%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  row-gap: 25px;
+}
+
+.bannerLeft h1 {
+  color: #fff;
+  font-size: 65px;
+
+  font-weight: 700;
+  line-height: 80px;
+  text-transform: capitalize;
+}
+
+.bannerLeft p {
+  color: #fff;
+  font-size: 16px;
+
+  font-weight: 400;
+  line-height: 27px;
+  text-transform: capitalize;
+}
+
+.banner-btn {
+  background-color: white;
+  color: #5956e8;
+  cursor: pointer;
+}
+
+.bannerRight {
+  width: 500%;
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-left: 20px;
+}
+
+.bannerRight img {
+  height: 600px;
+  margin-right: -80px;
+}
+
+/*=========== Banner Style =========== */
+
+/*=========== Services Style =========== */
+#searvicePart {
+  padding: 100px;
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  row-gap: 25px;
+}
+
+.heading__Title {
+  font-size: 50px;
+  font-weight: 700;
+  color: #181818;
+  text-transform: capitalize;
+}
+
+.heading__Details {
+  text-transform: capitalize;
+  padding: 0 274px;
+  text-align-last: center;
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(24, 24, 24, 0.7);
+  line-height: 27px;
+}
+
+.boxHolder {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.searviceBox {
+  width: 370px;
+  height: 385px;
+  padding: 63px 48px;
+  border: 1px solid #e3e3e3;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 20px;
+  transition: all 0.2s ease;
+}
+
+.searviceBox__Title {
+  font-size: 25px;
+  font-weight: 700;
+  color: #181818;
+  margin-top: 10px;
+}
+
+.searviceBox__Details {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(24, 24, 24, 0.7);
+  line-height: 27px;
+}
+
+.searviceBox:hover {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+/*=========== Services Style =========== */
+
+/*=========== Portfolio Style =========== */
+
+#portfolioPart {
+  padding: 100px 0px;
+}
+
+.portfolioWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.imageBox {
+  width: 270px;
+  height: 319px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.imageBox__Img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.overlay {
+  opacity: 0;
+  width: 230px;
+  height: 113px;
+  border-radius: 10px;
+  background-color: #5956e8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: -80%;
+  bottom: 5%;
+  transition: all ease-in-out 0.9s;
+  cursor: pointer;
+}
+.overlay__Title {
+  text-transform: capitalize;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.overlay__link {
+  text-transform: capitalize;
+  color: white;
+}
+.overlay__link i {
+  vertical-align: middle;
+}
+
+.imageBox:hover .overlay {
+  opacity: 1;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 5%;
+}
+/*=========== Portfolio Style =========== */
+
+/*=========== Team Member Style =========== */
+
+#teamMemberPart {
+  padding: 100px 0px;
+}
+
+.person {
+  width: 370px;
+  height: 444px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.personOverlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: inherit;
+  width: inherit;
+  border-radius: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  /*opacity: 0;*/
+  transition: all ease-in-out 0.9s;
+  cursor: pointer;
+}
+
+.personOverlay__Name {
+  text-transform: capitalize;
+  color: #fff;
+}
+
+.personOverlay__Designation {
+  text-transform: capitalize;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.person:hover .personOverlay {
+  background: linear-gradient(
+    to top,
+    rgba(89, 86, 232, 0.733),
+    rgb(255, 255, 255, 0%),
+    rgb(255, 255, 255, 0%),
+    rgb(255, 255, 255, 0%)
+  );
+  opacity: 1;
+}
+
+.MemberWrapper {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+/*===========Team Member Style =========== */
+
+/*=========== Customer Style =========== */
+#customerPart {
+  padding: 100px 0px;
+}
+
+.customer-modify {
+  align-items: flex-start;
+  padding: 0 0;
+  width: 700px;
+}
+
+.customerDetails-modify {
+  padding: 0 0;
+  text-align-last: start;
+  padding-right: 157px;
+}
+
+.customer {
+  width: 370px;
+  height: 425px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 48px 48px;
+  border: 1px solid #e3e3e3;
+  transition: all linear 0.2s;
+}
+.customerStar {
+  margin-top: 30px;
+}
+
+.customer__Details {
+  margin-top: 20px;
+  text-transform: capitalize;
+  color: #181818b2;
+  line-height: 27px;
+  font-weight: 600;
+}
+
+.customerName {
+  text-transform: capitalize;
+  margin-top: 15px;
+}
+
+.customer__Designation {
+  text-transform: capitalize;
+  color: #000000ce;
+  margin-top: 5px;
+}
+
+div.customerWrapper {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.customer:hover {
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+/*=========== Customer Style =========== */
+
+/*=========== News Style =========== */
+#newsPart {
+  padding: 100px 0px;
+}
+
+.news {
+  height: 490px;
+  width: 370px;
+  border: 1px solid #e3e3e3;
+  border-radius: 10px;
+}
+
+.news__img {
+  padding: 19px;
+}
+
+.userWrapper {
+  display: flex;
+  gap: 30px;
+  margin-top: 50px;
+}
+.user {
+  padding: 0 35px;
+}
+.user__icon {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 10px;
+}
+.user__Title {
+  margin-bottom: 15px;
+  text-transform: capitalize;
+  width: 70%;
+  color: #2e2e2e;
+}
+
+.user__Details {
+  text-transform: capitalize;
+  color: #5d5d5d;
+  line-height: 27px;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0px;
+  margin-bottom: 10px;
+}
+
+.user__extra {
+  text-transform: capitalize;
+  color: #5956e8;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+/*=========== News Style =========== */
+
+/*=========== News Style =========== */
+#footerPart {
+  height: 441px;
+  width: 100%;
+  background-color: #5956e81a;
+  padding: 100px 0px;
+}
+
+.footerWrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer__logo {
+  width: 50px;
+  height: 41px;
+  margin-left: 30px;
+}
+
+.footer__title {
+  text-transform: capitalize;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.footer__summary {
+  width: 300px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  color: #5d5d5d;
+  margin-top: 15px;
+}
+
+
+
+.footer__head {
+  text-transform: capitalize;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.footer__list li a  {
+  text-transform: capitalize;
+  color: #5D5D5D;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 35px;
+}
+  
+/*=========== News Style =========== */
